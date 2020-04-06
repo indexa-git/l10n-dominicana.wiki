@@ -1,10 +1,10 @@
 # Reporting Issues
 
 1. Make sure you've actually read the error message if there is one, it may really help
-2. No need to create an issue if you're making a PR to fix it. Describe the issue in the PR, it's the same as an issue, but with higher priority!
+2. No need to create an issue if you're [making a PR](https://github.com/odoo-dominicana/l10n-dominicana/wiki/Contributing#making-pull-requests) to fix it. Describe the issue in the PR, it's the same as an issue, but with higher priority!
 3. Double-check that the issue still occurs with both latest version of this repository and Odoo
-4. Search for similar issues before reporting anything
-5. If you're not sure it's a bug,  ask a question on Telegram or Facebook groups to find it out
+4. [Search](https://github.com/odoo-dominicana/l10n-dominicana/issues) for similar issues before reporting anything
+5. If you're not sure it's a bug,  ask a question on [Telegram](https://t.me/odoord) or [Facebook](https://www.facebook.com/groups/odoo.dominicana/) groups to find it out
 6. If you're a programmer, try investigating/fixing yourself, and consider making a Pull Request instead
 7. If you really think a new issue is useful, keep in mind that it will be treated with a much lower priority than a Pull Request
 

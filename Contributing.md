@@ -1,3 +1,5 @@
+Based on Odoo Contributing documentation.
+
 # Reporting Issues
 
 1. Make sure you've actually read the error message if there is one, it may really help

@@ -53,3 +53,15 @@ If you have a code error (a.k.a. traceback), do include it in your bug report us
 6. No conflicts! Rebase off the target branch just before submitting
 
 **Important: Please do NOT create pull requests with the same patch on multiple target branches. Fixes made in LTS versions (currently 11.0, 12.0, 13.0) will be forward ported to upper versions.**
+
+# Further information
+* [About issues](https://help.github.com/en/github/managing-your-work-on-github/about-issues)
+* [Creating an issue](https://help.github.com/en/github/managing-your-work-on-github/creating-an-issue)
+* [About pull requests](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-requests)
+* [About comparing branches in pull requests](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/about-comparing-branches-in-pull-requests)
+* [Creating a pull request](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request)
+* [About forks](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/about-forks)
+* [Configuring a remote for a fork](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/configuring-a-remote-for-a-fork)
+* [Creating a pull request from a fork](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request-from-a-fork)
+* [Requesting a pull request review](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/requesting-a-pull-request-review)
+* [Committing changes to a pull request branch created from a fork](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/committing-changes-to-a-pull-request-branch-created-from-a-fork)

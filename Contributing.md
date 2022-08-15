@@ -49,12 +49,12 @@ If you have a code error (a.k.a. traceback), do include it in your bug report us
 
 1. Make sure you target the **right branch**
 2. Keep your changes minimal, and strictly related to your issue (make other PRs if needed)
-3. Match the style of the surrounding code, in terms of whitespace, wrapping, etc.
+3. Match the style of the surrounding code, in terms of whitespace, wrapping, etc. Use [black](https://pypi.org/project/black/) formatter.
 4. Explain why you are doing a change, not what (should be understandable from the diff)
 5. Minimal commits! Rebase and squash your changes whenever you modify your PR and before submitting
 6. No conflicts! Rebase off the target branch just before submitting
 
-**Important: Please do NOT create pull requests with the same patch on multiple target branches. Fixes made in LTS versions (currently 11.0, 12.0, 13.0) will be forward ported to upper versions.**
+**Important: Please do NOT create pull requests with the same patch on multiple target branches. Fixes made in LTS versions (currently 11.0, 12.0, 13.0, 14.0, 15.0) will be forward ported to upper versions.**
 
 # Further information
 * [About issues](https://help.github.com/en/github/managing-your-work-on-github/about-issues)

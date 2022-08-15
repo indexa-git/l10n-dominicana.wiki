@@ -9,6 +9,7 @@ Based on Odoo Contributing documentation.
 5. If you're not sure it's a bug,  ask a question on [Telegram](https://t.me/odoord) or [Facebook](https://www.facebook.com/groups/odoo.dominicana/) groups to find it out
 6. If you're a programmer, try investigating/fixing yourself, and consider making a Pull Request instead
 7. If you really think a new issue is useful, keep in mind that it will be treated with a much lower priority than a Pull Request
+8. **Note that only the last 3 versions will receive fixes or improvements**
 
 If later on you create a pull request solving an opened issue, do not forget to reference it in your pull request (e.g.: "This patch fixes issue #42").
 
